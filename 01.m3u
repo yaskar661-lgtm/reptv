@@ -2381,7 +2381,7 @@ https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/in
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XbSHxd5/cnn.png",CNN PORTUGAL
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-2/cnnpt.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XbSHxd5/cnn.png",CNN PORTUGAL (backup)
-https://streambyte.alwaysdata.net/cnnpt.php
+https://streambyte.alwaysdata.net/cnnpt.php?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1QHfvZJ/sicnoc.png",SIC NOTÍCIAS
 https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/SwQdjcqH/rtpnot.png" user-agent="Mozilla/5.0 Firefox/152.0" origin="https://www.rtp.pt" referer="https://www.rtp.pt/play/direto/rtp3",RTP NOTÍCIAS
@@ -2999,15 +2999,15 @@ https://keshet-channel-freetv-index.onrender.com/isr/food.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV FOOD
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/isr2/food.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV MUSIC
-https://keshet-channel-freetv-index.onrender.com/isr/music.m3u8
+https://streambyte.alwaysdata.net/free_music.php?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV MUSIC
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/isr2/music.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV DRAMA
-https://streambyte.alwaysdata.net/free_drama.php
+https://streambyte.alwaysdata.net/free_drama.php?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV DRAMA
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/isr2/drama.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV COMEDY
-https://streambyte.alwaysdata.net/free_comedy.php
+https://streambyte.alwaysdata.net/free_comedy.php?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV COMEDY
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/isr2/comedy.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV KIDS
