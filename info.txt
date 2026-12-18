@@ -1,0 +1,3 @@
+Turkish:Bu liste 20.12.2026 itibariyle sona erecektir. Bir sonraki güncellemeler https://github.com/yaskar661-lgtm/freeiptv reposunda devam edecek.
+English:This list is expires at 20.12.2026, other updates starts on https://github.com/yaskar661-lgtm/freeiptv
+France:Cette liste expire le 20/12/2026. Les autres mises à jour commencent sur https://github.com/yaskar661-lgtm/freeiptv
